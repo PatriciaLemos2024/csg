@@ -2,7 +2,6 @@
 /target/
 build/
 *.class
-*.jar
 *.war
 
 # Spring Boot specific
