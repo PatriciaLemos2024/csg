@@ -1,0 +1,11 @@
+package com.example.indexing;
+
+public class LowerCase implements Rules {
+
+	@Override
+	public void apply(String word, Result result) {
+		// TODO Auto-generated method stub
+		
+	}
+
+}
